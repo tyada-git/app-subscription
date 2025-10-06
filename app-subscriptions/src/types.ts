@@ -19,9 +19,9 @@ export type SubscriptionsData = {
   updatedAt: string;
   activatedAt: string;
   activeUntil: string;
-  terminatedAt: null;
-  terminationReason: null;
-  terminationComment: null;
+  terminatedAt: string | null;
+  terminationReason: string | null;
+  terminationComment: string | null;
   rentalPeriod: number;
   monthlyPrice: number;
   state: string;
